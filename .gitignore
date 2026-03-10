@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.ruff_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+venv/
+data/
+inspire/
+logs/
+output/
+reports/
+tmp/

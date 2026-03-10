@@ -1,0 +1,23 @@
+{
+  "skill_name": "inspiration-daily",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我抓一下最近两天的技术 RSS 和 AI 论文，给我一份今日灵感简报。",
+      "expected_output": "Runs the fetch plus raw digest workflow and returns the newest report or a grounded summary.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我只想看最近 Arxiv 的 AI 论文更新，不要博客，帮我整理一下。",
+      "expected_output": "Uses the same project workflow but focuses the response on the Arxiv section of the generated digest.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这个 inspiration bot 是怎么做 tech scan 的？顺便生成一份 raw report。",
+      "expected_output": "Explains the fetch-store-render pipeline and uses the standard raw report generation path.",
+      "files": []
+    }
+  ]
+}
